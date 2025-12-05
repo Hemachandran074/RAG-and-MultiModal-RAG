@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langchain-groq
+langchain-openai
+pypdf
+pymupdf
+sentence-transformers
+faiss-cpu
+chromadb
+python-dotenv
+streamlit
+scikit-learn
+numpy
